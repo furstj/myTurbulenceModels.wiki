@@ -1,6 +1,13 @@
 # myTurbulenceModels wiki
 
+## Compatibility and branches
+
+* master - compatible with OpenFOAM 7, v1912, v2006
+* OF8 - compatible with OpenFOAM 8, note that mykkLOmega and kv2Omega are not yet available for compressible flows due to changes in momentum and thermophysical transport models in OpenFOAM 8.
+* there are older non-maintaned branches for OpenFOAM 3 to 5
+
 ## Compilation
+There are Allclean/Allmake scripts which do all necessary steps.
 
 ## Models
 
