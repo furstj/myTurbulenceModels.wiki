@@ -12,6 +12,7 @@ The model is based on
 * Kožulovič, D., Juchmann, N. A., Führing, A., & Bode, C. (2022, June). Transition Model Extension for Roughness Effects. Proceedings of ASME Turbo Expo 2022. http://asmedigitalcollection.asme.org/GT/proceedings-pdf/GT2022/86113/V10CT32A042/6937172/v10ct32a042-gt2022-83277.pdf
 
 The $F_{Ar}$ term from the paper was replaced by $10 b F_{Ar}$ with $b$ defined as
+
 $$b = \left(\frac{1}{2}\sin\left(zzz\right) + \frac{1}{2}\right)^2$$
 
 
