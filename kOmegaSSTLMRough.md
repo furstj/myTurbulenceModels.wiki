@@ -14,7 +14,7 @@ The model is based on
 The $F_{Ar}$ term from the paper was replaced by $10 b F_{Ar}$ with $b$ defined as
 
 ```math
-b = \left(\frac{1}{2}\sin\left(zzz\right) + \frac{1}{2}\right)^2$$
+b = \left(\frac{1}{2}\sin\left(\pi \min\left(\frac{Re_{\theta t} - 97}{155}, \frac{1}{2}\right)\right) + \frac{1}{2}\right)^2
 ```
 
 ## `Langel2017`
