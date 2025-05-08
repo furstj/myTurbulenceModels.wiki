@@ -13,10 +13,9 @@ The model is based on
 
 The $F_{Ar}$ term from the paper was replaced by $10 b F_{Ar}$ with $b$ defined as
 
-latexmath:
-----
+```math
 b = \left(\frac{1}{2}\sin\left(zzz\right) + \frac{1}{2}\right)^2$$
-----
+```
 
 ## `Langel2017`
 ## `Langel2017a`
