@@ -31,4 +31,4 @@ The model uses an optional curvature correction which is activated in *constant/
     }
 
 ### kOmegaSSTLMRough
-The 5 equation turbulence and transition model for distributed wall roughness. Description of the model as well as some results are on a separate page.
+The 5 equation turbulence and transition model for distributed wall roughness. Description of the model as well as some results are on a separate [page](kOmegaSSTLMRough).
