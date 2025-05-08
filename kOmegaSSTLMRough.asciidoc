@@ -1,1 +1,7 @@
 # kOmegaSSTLMRough model
+
+The model is a modification of the Langtry's and Menter's transition and turbulence model originally proposed by Dassler and others in
+
+```
+Dassler, P., Kožulović, D., & Fiala, A. (2010). Modelling of Roughness-Induced Transition Using Local Variables. V European Conference on Computational Fluid Dynamics ECCOMAS CFD, July 2010, 1–17. http://www.aircraft-engines.com/en/technologies/engineering_news/others/Fiala_Modelling_of_roughness-induced_en.pdf
+```
