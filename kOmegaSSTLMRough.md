@@ -7,6 +7,13 @@ The model is a modification of the Langtry's and Menter's transition and turbule
 The package contains three variants of the model, see next sections
 
 ## `Kozulovic2022` 
+The model is based on
+
+* Kožulovič, D., Juchmann, N. A., Führing, A., & Bode, C. (2022, June). Transition Model Extension for Roughness Effects. Proceedings of ASME Turbo Expo 2022. http://asmedigitalcollection.asme.org/GT/proceedings-pdf/GT2022/86113/V10CT32A042/6937172/v10ct32a042-gt2022-83277.pdf
+
+The $FAr$ term from the paper was replaced by $\tilde{FAr} = 10\,b(Re_{\theta_t})\,FAr$ with $b$ defined as
+
+
 ## `Langel2017`
 ## `Langel2017a`
 
