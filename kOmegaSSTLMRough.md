@@ -79,9 +79,8 @@ Position of the transition was evaluated as the point of minimal wall shear stre
 
 ### Results for `Kozulovic2022` model
 
+|:--:|:--:|
 | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_ZPG1.png "ZPG1") | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_APG2.png "APG2") |
-|:--:|:--:|
 | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_APG3.png "APG3") | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_FPG4.png "FPG4") |
-|:--:|:--:|
-
+| Popiska ||
 
