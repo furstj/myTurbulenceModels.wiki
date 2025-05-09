@@ -81,7 +81,7 @@ Position of the transition was evaluated as the point of minimal wall shear stre
 
 | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_ZPG1.png "ZPG1") |
 |:--:| 
-| *Distribution of $c_f$ for ZPG1 case* |
+| Distribution of $c_f$ for ZPG1 case |
 
 ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_APG2.png "APG2")
 *Distribution of $c_f$ for APG2 case*
