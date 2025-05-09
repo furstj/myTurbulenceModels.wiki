@@ -68,10 +68,14 @@ where $q_1 = 0.5 U_1^2$.
 
 The problem was solved with $U_1 = 20 m/s$, $L = 1m$ and viscosity $\nu = 1.5\cdot10^{-5} m^2/s$. The domain begins at $x=-0.005 m$ and ends at $x = 1.2 m$. The height of the domain at the inlet is $0.1495$. The shape of the upper wall is modified from $x=0$ to $x=1 m$ in order to match given pressure gradient.
 
-| Case | ITU (%) | $\nu_t/\nu |
-|------|---------|------------|
-| ZPG1 | 1.14    | 200        |
-| APG1 | 1.20    | 200        |
-| APG3 | 1.30    | 200        |
-| FPG4 | 1.25    | 200        |
+| Case | ITU (%) | $\nu_t/\nu$ |
+|------|---------|-------------|
+| ZPG1 | 1.14    | 200         |
+| APG1 | 1.20    | 200         |
+| APG3 | 1.30    | 200         |
+| FPG4 | 1.25    | 200         |
 
+Position of the transition was evaluated as the point of minimal wall shear stress.
+
+### Results for `Kozulovic2022` model
+![](testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_ZPG1.png "ZPG1")
