@@ -82,5 +82,10 @@ Position of the transition was evaluated as the point of minimal wall shear stre
 | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_ZPG1.png "ZPG1") | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_APG2.png "APG2") |
 |:--:|:--:|
 | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_APG3.png "APG3") | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_FPG4.png "FPG4") |
-| Popiska ||
+| $c_f$ for ZPG1 (top) and APG3 (down) | $c_f$ for APG2 (top) and FPG4 (down)|
+
+| ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/Rext_ZPG1.png "ZPG1") | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/Rext_APG2.png "APG2") |
+|:--:|:--:|
+| ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/Rext_APG3.png "APG3") | ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/Rext_FPG4.png "FPG4") |
+| Transition position for ZPG1 (top) and APG3 (down) | Transition position for APG2 (top) and FPG4 (down)|
 
