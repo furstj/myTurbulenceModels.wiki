@@ -78,9 +78,8 @@ The problem was solved with $U_1 = 20 m/s$, $L = 1m$ and viscosity $\nu = 1.5\cd
 Position of the transition was evaluated as the point of minimal wall shear stress.
 
 ### Results for `Kozulovic2022` model
-![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_ZPG1.png "ZPG1")
-{:.image-caption}
-*Distribution of $c_f$ for ZPG1 case*
+|![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_ZPG1.png "ZPG1")|
+|*Distribution of $c_f$ for ZPG1 case*|
 
 ![](https://github.com/furstj/myTurbulenceModels/blob/main/testCases/Feindt/kOmegaSSTLMRough.Kozulovic2022/results/cf_APG2.png "APG2")
 *Distribution of $c_f$ for APG2 case*
