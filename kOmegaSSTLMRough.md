@@ -21,7 +21,8 @@ The model is activated by setting `roughnessModel` to `Kozulovic2022` inside the
 
 Note that the boundary condition for `Ar` at the wall is the `roughnessAmplification`. For `omega` one should use `omegaWilcoxRoughWallFunction`.
 
-Note: this model is still highly experimental and you should prefer one of the Langel's models.
+> [!WARNING]
+> This model is still highly experimental and you should prefer one of the Langel's models.
 
 ## `Langel2017`
 The model is based on 
@@ -44,3 +45,26 @@ Note that the function $b$ was modified by adding $min$ into the argument of $si
 The model is activated by setting `roughnessModel` to `Langel2017a` inside the `constant/turbulenceProperties`.
 
 Note that the boundary condition for `Ar` at the wall is the `roughnessAmplification`. For `omega` one should use `omegaWilcoxRoughWallFunction`.
+
+# Validation
+
+## Feindt's rough flat plate flow
+
+The validation has been performed for the case of transitional flows over a flat plate according to
+
+* Feindt, E. G. (1957). Untersuchungen über die Abhängigkeit des Umschlages laminar- turbulent von der Oberflächenrauhigkeit und der Druckverteilung. Technische Hochschule Carolo-Wilhelmina zu Braunschweig,
+
+> [!NOTE]
+> The original report was not available and the experimental data were digitized from Langel's reports.
+
+Four different cases were assumed:
+
+* ZPG1 - case with zero pressure gradient
+* APG2 - case with adverse pressure gradient $dp/dx = 0.4 q_1/L$
+* APG3 - case with adverse pressure gradient $dp/dx = 0.8 q_1/L$
+* APG3 - case with favorable pressure gradient $dp/dx = -0.4 q_1/L$
+
+where $q_1 = 0.5 U_1^2$. 
+
+The problem was solved with $U_1 = 20 m/s$, $L = 1m$ and viscosity $\nu = 1.5\cdot10^{-5} m^2/s$.
+
